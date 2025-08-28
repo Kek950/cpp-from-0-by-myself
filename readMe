@@ -1,0 +1,4 @@
+hi the project can be compiled by this code in terminal and meant to linux i dont know how will it perform on windous or mac 
+cd compiling/
+qmake tic_tac_toe.pro
+make
