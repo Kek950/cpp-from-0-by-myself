@@ -1,0 +1,31 @@
+QWidget {
+    background-color: #222222;
+    color: #000000;
+}
+
+QPushButton {
+    background-color: #444444;
+    font-size: 48px;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+QPushButton[winningCell="true"] {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#controlButtons{
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+QLabel {
+    font-size: 20px;
+    font-weight: bold;
+    color: #DDDDDD;
+}
+
+QPushButton:hover {
+    background-color: #555555;
+}
